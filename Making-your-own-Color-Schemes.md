@@ -1,4 +1,4 @@
-Diskette is a theme I created on-top of the base of another theme that I made, that being **notheme**. 
+Diskette is a theme I created on top of another theme that I made, that theme being **notheme**. 
 
 For this reason, making your own color schemes can be a bit perplexing at times. I could've made the conscious effort to better decouple the two *or* even written this theme from scratch, just for the sake of more granular control for the end user... but just like the reason I'm unemployed, I am one lazy mother fucker.
 
