@@ -35,7 +35,7 @@ We are going to navigate to these two lines here. **Color Schemes** & **Fancy Wi
 
 I'm using Vencord, so I'm going to show you how to do this on **Vencord** and **Vesktop**.
 
-## Vencord (Discord + Vencord mod)
+## ![vencord sorry for stealing luckfire](https://discord-extensions.github.io/assets/icons/vencord.gif) **[Vencord](https://github.com/Vendicated/Vencord)**
 
 Go to **__User Settings__ > Vencord > Vencord > Enable window transparency**. Enable this.
 
@@ -69,9 +69,11 @@ After **Restarting your Discord client**, you should no longer see Hatsune Miku,
 
 ![image](https://github.com/SlippingGittys-Discord-Themes/Diskette/assets/76500838/42a2681a-6a91-490d-98ac-adf8d59a9c71)
 
-## Vesktop
+## ![vesktop booooys. ugh... boyssss](https://discord-extensions.github.io/assets/icons/vencord.gif) **[Vesktop](https://github.com/Vencord/Vesktop)**
 
-Go to **__User Settings__ > Vencord > Transparency Options > Enable window transparency**. Enable one of these. Again, I'm using **Acrylic**. Feel try the other options.
+You should not need **MicaForEveryone** for Translucency on Vesktop.
+
+Go to **__User Settings__ > Vencord > Vesktop Settings > Transparency Options > Enable window transparency**. Enable one of these. Again, I'm using **Acrylic**. Feel try the other options.
 
 ![image](https://github.com/SlippingGittys-Discord-Themes/Diskette/assets/76500838/78ccae86-6be7-4f6b-9ee3-18bf84ec345d)
 
