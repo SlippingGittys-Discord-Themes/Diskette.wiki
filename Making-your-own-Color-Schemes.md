@@ -4,7 +4,7 @@ For this reason, making your own color schemes can be a bit perplexing at times.
 
 ### From here on out, the assumption is that you're going to have **Diskette.theme.css** open in your favorite text editor of choice. I'll be using VSCode.
 
-# Making your own theme profile
+# Making your own Color Scheme
 
 ```css
 /* Background Colors */
@@ -23,7 +23,8 @@ For this reason, making your own color schemes can be a bit perplexing at times.
   --accent-selected: rgb(49, 49, 49);
   --accent-focused: rgb(49, 49, 49);
   --borders: rgb(200, 65, 200) 1px solid;
-  --bordersH: rgb(255, 85, 255); 
+  --bordersH: rgb(255, 85, 255);
+  --bordersW: rgb(200, 65, 200);
 }
 ```
 
@@ -63,5 +64,57 @@ You can change the top variable `--projectCabBackground` to whatever you like, l
 ![image](https://github.com/SlippingGittys-Discord-Themes/Diskette/assets/76500838/baa6bbd5-75a6-44ce-9c50-8d44aff5bccc)
 
 ![image](https://github.com/SlippingGittys-Discord-Themes/Diskette/assets/76500838/9c2abec2-83ea-4da0-b50d-c4edcb4ff5d6)
+
+## Window Borders
+
+This is something that users are allowed to **enable** on their own ends from the Diskette.theme.css file, regardless if this is something your Color Scheme includes or not. 
+
+Right now, this feature is **Windows only**. Linux users and macOS users who would know how to make this look good, feel free to reach out <3
+
+### How to enable
+
+Open **Diskette.theme.css** in a text editor, and then change `--showBorders: hidden;` to ``--showBorders: N/A;``
+
+![image](https://github.com/SlippingGittys-Discord-Themes/Diskette/assets/76500838/aca79c8a-77c2-402f-84e0-dd2583cfc2e1)
+
+### If your Color Scheme supports this, you'll get a result like this
+
+![image](https://github.com/SlippingGittys-Discord-Themes/Diskette/assets/76500838/9c28e536-3e13-4fcc-912a-e6831708892c)
+
+Color Schemes with this border **will** have the `--bordersW` variable in their .css file, typically organized under `/* Accents */`.
+
+- `--bordersW` variable must have a color (HEX/RGBA/"color").
+- `border:` **must** include `var(--bordersW)`, followed by the **border type** and how **thick it is**. 
+   - **in example:**
+
+```css
+/* Accents */
+:root {
+  --accent: rgb(0, 255, 221);
+  --accent-hover: rgba(8, 0, 56, 0.977);
+  --accent-selected: rgb(18, 0, 83);
+  --accent-focused: rgb(29, 0, 46);
+  --borders: rgb(200, 65, 200) 1px solid;
+  --bordersH: rgb(255, 85, 255);
+  --bordersW: rgba(200, 65, 200); 
+}
+
+/* Window Border for Windows */
+.platform-win body::before {
+  border: var(--bordersW) 2px solid;
+  border-radius: 1px;
+
+/* The following can generally be ignored, feel free to play with this if you want.
+ This basically just keeps the border where it should be. */
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  pointer-events: none;
+  z-index: 9999;
+  visibility: var(--showBorder, visible);
+}
+```
 
 
