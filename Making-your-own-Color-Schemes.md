@@ -117,7 +117,7 @@ Color Schemes with this border **will** have the `--bordersW` variable in their 
 }
 ```
 
-### How to change the text colors?
+## How to change the text colors?
 
 use the following variables
 
