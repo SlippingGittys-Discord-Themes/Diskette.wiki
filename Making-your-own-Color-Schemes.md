@@ -117,4 +117,26 @@ Color Schemes with this border **will** have the `--bordersW` variable in their 
 }
 ```
 
+### How to change the text colors?
+
+use the following variables
+
+```css
+/* replace "red" with your desired color */
+.theme-dark {
+    --text-normal: red;
+    --text-muted: red;
+    --interactive-active: red;
+    --interactive-hover: red;
+    --interactive-muted: red;
+    --interactive-normal: red;
+    --header-primary: red;
+    --header-secondary: red;
+    --channels-default: red;
+    --channel-icon: red;
+    --input-placeholder-text: red;
+    --channel-text-area-placeholder: red;
+}
+```
+
 
