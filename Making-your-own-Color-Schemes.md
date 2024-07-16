@@ -1,8 +1,6 @@
-Diskette is a theme I created on top of another theme that I made, that theme being **notheme**. 
+Diskette is a theme made by vozy (SlippingGitty) based on notheme.
 
-For this reason, making your own color schemes can be a bit perplexing at times. I could've made the conscious effort to better decouple the two *or* even written this theme from scratch, just for the sake of more granular control for the end user... but just like the reason I'm unemployed, I am one lazy mother fucker.
-
-### From here on out, the assumption is that you're going to have **Diskette.theme.css** open in your favorite text editor of choice. I'll be using VSCode.
+We recommend using quickcss from your favorite discord mod to edit the css inside the codeblocks here. 
 
 # Making your own Color Scheme
 
@@ -69,13 +67,7 @@ You can change the top variable `--projectCabBackground` to whatever you like, l
 
 This is something that users are allowed to **enable** on their own ends from the Diskette.theme.css file, regardless if this is something your Color Scheme includes or not. 
 
-Right now, this feature is **Windows only**. Linux users and macOS users who would know how to make this look good, feel free to reach out <3
-
-### How to enable
-
-Open **Diskette.theme.css** in a text editor, and then change `--showBorders: hidden;` to ``--showBorders: N/A;``
-
-![image](https://github.com/SlippingGittys-Discord-Themes/Diskette/assets/76500838/aca79c8a-77c2-402f-84e0-dd2583cfc2e1)
+Right now, this feature is available only for clients that feature the "Windows Title Bar", e.g. official client on Windows, Vesktop on Linux
 
 ### If your Color Scheme supports this, you'll get a result like this
 
